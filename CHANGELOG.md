@@ -1,3 +1,9 @@
+## 0.4.8 (2026-12-10)
+
+### Fixes
+
+- Update coreutils to v0.25.5
+
 ## 0.4.7 (2026-11-10)
 
 ### Features
