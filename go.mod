@@ -1,4 +1,4 @@
-module go.sia.tech/explored // v0.4.7
+module go.sia.tech/explored // v0.4.8
 
 go 1.27.0
 
