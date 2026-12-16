@@ -751,6 +751,12 @@ func TestDifficultyMetrics(t *testing.T) {
 			Timestamp:    genesisBlock.Timestamp.Add(time.Duration(cs.Index.Height+1) * network.BlockInterval),
 			MinerPayouts: []types.SiacoinOutput{{Value: cs.BlockReward()}},
 		}
+		if height := cs.Index.Height + 1; height >= network.HardforkV2.AllowHeight {
+			b.V2 = &types.V2BlockData{
+				Height:     height,
+				Commitment: cs.Commitment(b.MinerPayouts[0].Address, nil, nil),
+			}
+		}
 		if !coreutils.FindBlockNonce(cs, &b, time.Second) {
 			panic("failed to mine test block quickly enough")
 		}
