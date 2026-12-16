@@ -7,8 +7,8 @@ require (
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/mattn/go-sqlite3 v1.14.54
 	github.com/oschwald/geoip2-golang v1.13.0
-	go.sia.tech/core v0.22.1
-	go.sia.tech/coreutils v0.25.6
+	go.sia.tech/core v0.22.2
+	go.sia.tech/coreutils v0.25.7
 	go.sia.tech/jape v0.14.5
 	go.uber.org/goleak v1.3.0
 	go.uber.org/zap v1.28.0
@@ -37,13 +37,13 @@ require (
 	github.com/rogpeppe/go-internal v1.16.0 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	go.etcd.io/bbolt v1.5.1 // indirect
-	go.sia.tech/mux v1.5.5 // indirect
+	go.sia.tech/mux v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 )

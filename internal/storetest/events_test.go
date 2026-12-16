@@ -702,7 +702,7 @@ func TestEventV2PayoutContract(t *testing.T) {
 	n.AssertEvents(t, addr2, ev1)
 
 	// see if confirmations number goes up when we mine another block
-	n.MineTransactions(t)
+	n.MineV2Transactions(t)
 
 	// MerkleProof changes
 	ev1.Data = explorer.EventPayout{SiacoinElement: n.GetSCE(t, scID)}
