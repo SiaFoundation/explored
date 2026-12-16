@@ -1,3 +1,10 @@
+## 0.4.8 (2026-12-16)
+
+### Fixes
+
+- Update core to v0.22.2 and coreutils to v0.25.7
+- Update coreutils to v0.25.5
+
 ## 0.4.7 (2026-11-10)
 
 ### Features
