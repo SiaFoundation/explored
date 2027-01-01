@@ -10,5 +10,5 @@ on:
 
 jobs:
   add-to-project:
-    uses: SiaFoundation/workflows/.github/workflows/project-add.yml@9e13e8078701c7c8cbfe20f2029275b5f447917e # master
+    uses: SiaFoundation/workflows/.github/workflows/project-add.yml@8e85a48f18c944fe758ac8a698b89575310ce63b # master
     secrets: inherit
